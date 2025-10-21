@@ -1,0 +1,10 @@
+metaTrader5
+pandas
+numpy
+lightgbm
+scikit-learn
+joblib
+tensorflow
+openai
+python-dotenv
+matplotlib

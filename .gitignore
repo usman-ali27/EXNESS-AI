@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+models/
+*.h5
+*.joblib
+signals_log.csv
+*.csv
+\.env
+config.bat
+node_modules
